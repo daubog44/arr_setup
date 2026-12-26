@@ -110,7 +110,7 @@ global:
       tag: 2026.12.2
     autobrr:
       repository: ghcr.io/autobrr/autobrr
-      tag: v1.92.0
+      tag: v1.94.0
     ntfy:
       repository: binwiederhier/ntfy
       tag: v2.39.0
